@@ -1,0 +1,15 @@
+{
+  "name": "bianjing-scroll-3d",
+  "version": "0.8.0",
+  "private": true,
+  "description": "汴京入画 · 清明上河图 Three.js 第一人称漫游",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tests/walkthrough.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+.pnpm-store/
+/Win64/
+/阶段存档/
+/预览/*
+!/预览/08-汴水春晓/
+/*.zip
+.env
+.env.*
+.DS_Store
+Thumbs.db
